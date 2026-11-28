@@ -1,0 +1,7 @@
+# 绝不提交明文或密钥
+profile.json
+*.key
+*.pem
+signing.*
+aes.*
+client-constants.json
